@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Syed Moh — Backend Engineer & Solo Founder · Zyvibe Network</title>
-<meta name="description" content="Syed Moh (Moh) — backend engineer and solo founder building the Zyvibe Network: an AI-agent directory, an SEO software directory, a solo-builder blog, and a founder hub of modular digital blueprints. Ex-Citibank engineer, NYC × D.C." />
+<meta name="description" content="Syed Moh (Moh) — backend engineer and solo founder building the Zyvibe Network: an AI-agent directory, an SEO software directory, a solo-builder blog, and a founder portfolio. Ex-Citibank engineer, NYC × D.C." />
 <meta name="author" content="Syed Moh" />
 <link rel="canonical" href="https://zyvibe.me/" />
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
@@ -16,7 +16,7 @@
 <meta property="og:site_name" content="Zyvibe Network" />
 <meta property="og:url" content="https://zyvibe.me/" />
 <meta property="og:title" content="Syed Moh — Backend Engineer & Solo Founder" />
-<meta property="og:description" content="Building the Zyvibe Network — AI-agent directory, SEO software directory, solo-builder guides, and a founder hub of modular digital blueprints." />
+<meta property="og:description" content="Building the Zyvibe Network — AI-agent directory, SEO software directory, solo-builder guides, and a founder portfolio." />
 <meta property="og:image" content="https://zyvibe.me/assets/syed-moh.jpg" />
 <meta property="og:image:width" content="560" />
 <meta property="og:image:height" content="700" />
@@ -26,14 +26,14 @@
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Syed Moh — Backend Engineer & Solo Founder" />
-<meta name="twitter:description" content="Building the Zyvibe Network. Ex-Citibank engineer shipping modular digital blueprints from NYC × D.C." />
+<meta name="twitter:description" content="Building the Zyvibe Network. Ex-Citibank engineer building developer directories from NYC × D.C." />
 <meta name="twitter:image" content="https://zyvibe.me/assets/syed-moh.jpg" />
 
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%23111214%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2258%25%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22700%22%20fill%3D%22%23f4f3ee%22%20text-anchor%3D%22middle%22%3EZ%3C/text%3E%3Ccircle%20cx%3D%2246%22%20cy%3D%2220%22%20r%3D%224%22%20fill%3D%22%23e05a47%22/%3E%3C/svg%3E" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <!-- Google tag (gtag.js) — cross-domain across the Zyvibe Network -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=GT-NNXKN8VR"></script>
@@ -85,9 +85,9 @@
   --border:rgba(255,255,255,0.13); --border-strong:rgba(255,255,255,0.26);
   --accent:#e05a47; --accent-ink:#ffffff;
   --maxw:1120px;
-  --font-display:'Space Grotesk',system-ui,sans-serif;
+  --font-display:'Inter',system-ui,sans-serif;
   --font-body:'Inter',system-ui,sans-serif;
-  --font-mono:'Space Mono',ui-monospace,monospace;
+  --font-mono:'IBM Plex Mono',ui-monospace,monospace;
 }
 html[data-theme="light"]{
   --bg:#f4f3ee; --surface:#ffffff; --surface-2:#edece4;
@@ -164,7 +164,7 @@ section{padding:84px 0;border-bottom:1px solid var(--border)}
 .pillar .go svg{width:15px;height:15px;transition:transform .2s}
 .pillar:hover .go svg{transform:translate(3px,-3px)}
 .pillar .here{font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--accent);border:1px solid var(--accent);padding:3px 8px}
-.blueprints{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+
 .bp{border:1px solid var(--border);background:var(--surface);padding:26px;display:flex;flex-direction:column;gap:12px;transition:border-color .18s,transform .18s}
 .bp:hover{border-color:var(--border-strong);transform:translateY(-2px)}
 .bp .mono{color:var(--accent)}
@@ -214,7 +214,7 @@ footer.site{padding:52px 0 40px}
   .pillars .pillar{border-right:0}
   .pillars .pillar:nth-last-child(-n+2){border-bottom:1px solid var(--border)}
   .pillars .pillar:last-child{border-bottom:0}
-  .blueprints{grid-template-columns:1fr}
+
   .about-grid{grid-template-columns:1fr;gap:30px}
   .about-photo{max-width:320px}
   .contact-grid{grid-template-columns:1fr}
@@ -227,7 +227,25 @@ footer.site{padding:52px 0 40px}
   .hero-meta div:last-child{border-bottom:0}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+html:root,html[data-theme="dark"]{--bg-canvas:#111111;--bg:#111111;--text-primary:#FAFAFA;--text:#FAFAFA;--accent:#E11D48;--accent-signal:#E11D48;--accent-signal-text:#ff7192}
+html[data-theme="light"]{--bg-canvas:#FAFAFA;--bg:#FAFAFA;--text-primary:#111111;--text:#111111;--accent:#E11D48;--accent-signal:#E11D48;--accent-signal-text:#be123c}
+body{font-family:var(--font-inter,Inter),sans-serif;font-size:16px;line-height:1.55}
+main h1[class],main h1,main h2[class],main h2,.zy-info h2{font-family:inherit;font-weight:700;letter-spacing:-.035em;line-height:1.12}
+main h1[class],main h1{font-size:clamp(2.125rem,5vw,3.75rem)}
+main h2[class],main h2,.zy-info h2{font-size:clamp(1.5rem,3vw,2.125rem)}
+.zy-foot,.zy-info{box-sizing:border-box;width:min(92%,1180px);margin:auto;padding:3rem 0;border-top:1px solid #8886}
+.zy-foot{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;font-size:14px}
+.zy-foot strong{font:600 13px var(--font-plex-mono,"IBM Plex Mono"),monospace;text-transform:uppercase}
+.zy-foot a{display:block;margin-top:.65rem;color:inherit;text-decoration:none}
+.zy-foot a:hover,.zy-info a{text-decoration:underline;text-decoration-color:#E11D48;text-underline-offset:4px}
+.zy-info p{max-width:68ch;margin:1rem 0}.zy-info summary{cursor:pointer;font-weight:600;padding:.7rem 0}
+@media(max-width:720px){.zy-foot{grid-template-columns:1fr 1fr;gap:1.5rem .75rem}}
+
+@media(min-width:861px){.mobile-nav{display:none}}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What can I compare?", "acceptedAnswer": {"@type": "Answer", "text": "Compare agent runtimes, model costs and hosting requirements for real workflows, or check SEO tools against their free limits and billing periods."}}, {"@type": "Question", "name": "Does sponsorship influence the directory?", "acceptedAnswer": {"@type": "Answer", "text": "Paid placements are labeled Advertisement. Sponsorship does not change editorial evidence labels or buy a recommendation."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Zyvibe","url":"https://zyvibe.com/","founder":{"@type":"Person","name":"Syed Moh","url":"https://zyvibe.me/"}}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -237,31 +255,30 @@ footer.site{padding:52px 0 40px}
     <div class="nav" id="nav">
       <a href="/" aria-label="Zyvibe home">
         <svg class="wm" viewBox="0 0 112 26" role="img" aria-label="Zyvibe">
-          <text x="0" y="20" font-family="Space Grotesk, Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="-0.8" fill="currentColor">Zyvibe</text>
+          <text x="0" y="20" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="-0.8" fill="currentColor">Zyvibe</text>
           <circle cx="104" cy="18" r="3.2" fill="#e05a47"/>
         </svg>
       </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#network">Network</a>
-        <a href="#blueprints">Blueprints</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </nav>
+      <nav class="nav-links" aria-label="Primary"><a href="https://zyvibe.com/use-cases">AI Workflows</a>
+<a href="https://seo.zyvibe.com/">SEO Tools</a>
+<a href="https://blog.zyvibe.com/">Guides</a>
+<a href="https://zyvibe.me/">Founder</a>
+<a href="https://zyvibe.com/submit">Submit</a></nav>
       <div class="nav-right">
         <button class="toggle" id="themeBtn" aria-label="Toggle light / dark theme" type="button">
           <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
         </button>
-        <a href="#contact" class="btn btn-accent">Work with me</a>
+        <a href="#contact" class="btn btn-accent">Contact</a>
         <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" type="button">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
         </button>
       </div>
     </div>
-    <nav class="mobile-nav" aria-label="Mobile">
-      <a href="#network">Network</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
+    <nav class="mobile-nav" aria-label="Mobile"><a href="https://zyvibe.com/use-cases">AI Workflows</a>
+<a href="https://seo.zyvibe.com/">SEO Tools</a>
+<a href="https://blog.zyvibe.com/">Guides</a>
+<a href="https://zyvibe.me/">Founder</a>
+<a href="https://zyvibe.com/submit">Submit</a></nav>
   </div>
 </header>
 
@@ -274,8 +291,8 @@ footer.site{padding:52px 0 40px}
         <span class="rule"></span>
         <span class="mono">Founder Hub · zyvibe.me</span>
       </div>
-      <h1 class="hero-title">Syed Moh<span class="accent">.</span><br><span class="dim">Backend engineer &amp;<br>solo founder building the</span> Zyvibe Network.</h1>
-      <p class="hero-lede">I ship small, sharp, edge-native products — and publish the modular blueprints behind them. Four live properties, one operator, no retainers.</p>
+      <h1 class="hero-title">Syed Moh<span class="accent">.</span> <br><span class="dim">Backend engineer &amp; <br>solo founder building the</span> Zyvibe Network.</h1>
+      <p class="hero-lede">I ship small, sharp, edge-native products — and document the decisions behind them.</p>
       <div class="hero-cta">
         <a href="#network" class="btn btn-accent">Explore the network
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
@@ -332,7 +349,7 @@ footer.site{padding:52px 0 40px}
       <div class="pillar" aria-current="page">
         <div class="pillar-top"><span class="pillar-no">P4</span><span class="here">You are here</span></div>
         <h3>Founder Hub</h3>
-        <p>zyvibe.me — the founder hub and home of the modular digital blueprints that power the whole network.</p>
+        <p>zyvibe.me — my background, projects and engineering notes.</p>
         <span class="go" style="color:var(--text-mute)">This site</span>
       </div>
     </div>
@@ -350,7 +367,7 @@ footer.site{padding:52px 0 40px}
       <span class="sec-index">03 — About</span>
       <h2 style="margin-top:12px">One operator. Full stack. No agency layer.</h2>
       <p>I'm Moh — <strong>Syed Moh</strong>. I spent four years as a full-stack engineer at <strong>Citibank</strong> before going solo to build the Zyvibe Network end to end: product, backend, SEO, and infrastructure.</p>
-      <p>The thesis is simple. A single engineer with the right edge-native stack can run what used to take a team — so I build lean, ship fast, and publish the blueprints instead of selling retainers.</p>
+      <p>The thesis is simple. A single engineer with the right edge-native stack can run what used to take a team — so I build lean, ship fast, and document what works.</p>
       <p>Based between <strong>Clinton, Maryland</strong> and the NYC × D.C. corridor.</p>
     </div>
   </div>
@@ -362,7 +379,7 @@ footer.site{padding:52px 0 40px}
       <div>
         <span class="sec-index">04 — Contact</span>
         <h2 style="margin-top:12px">Find me, follow the build.</h2>
-        <p>Verified links only. The newsletter is where the blueprints land first.</p>
+        <p>Follow my projects and engineering notes.</p>
       </div>
     </div>
     <div class="contact-grid">
@@ -384,7 +401,7 @@ footer.site{padding:52px 0 40px}
       </div>
       <div class="newsletter">
         <span class="mono accent">The Zyvibe Digest</span>
-        <h3>Blueprints, builds &amp; SEO notes — in your inbox.</h3>
+        <h3>Builds &amp; SEO notes — in your inbox.</h3>
         <p>Practical solo-builder playbooks from across the network. Sent from the digest, never spam.</p>
         <a href="https://blog.zyvibe.com" target="_blank" rel="noopener" class="btn btn-accent" style="align-self:flex-start">Subscribe on the blog
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
@@ -394,45 +411,36 @@ footer.site{padding:52px 0 40px}
   </div>
 </section>
 
-</main>
+<section class="zy-info"><h2>What Is Zyvibe?</h2><p>Zyvibe helps solo developers choose AI workflows and search tools. I’m Syed Moh. I built the directories and write about the engineering decisions behind them.</p><a href="https://zyvibe.com/compare-harnesses">Compare agent costs</a><details><summary>What can I compare?</summary><p>Compare agent runtimes, model costs and hosting requirements for real workflows, or check SEO tools against their free limits and billing periods.</p></details><details><summary>Does sponsorship influence the directory?</summary><p>Paid placements are labeled Advertisement. Sponsorship does not change editorial evidence labels or buy a recommendation.</p></details></section></main>
 
-<footer class="site">
-  <div class="wrap">
-    <div class="foot-top">
-      <div style="max-width:260px">
-        <svg class="wm" viewBox="0 0 112 26" role="img" aria-label="Zyvibe" style="margin-bottom:14px">
-          <text x="0" y="20" font-family="Space Grotesk, Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="-0.8" fill="currentColor">Zyvibe</text>
-          <circle cx="104" cy="18" r="3.2" fill="#e05a47"/>
-        </svg>
-        <p style="color:var(--text-dim);font-size:14px;margin:0">The founder hub of the Zyvibe Network. Built solo, deployed on the edge.</p>
-      </div>
-      <div class="foot-net">
-        <div class="foot-col">
-          <span class="mono">Network</span>
-          <a href="https://zyvibe.com" target="_blank" rel="noopener">zyvibe.com</a>
-          <a href="https://seo.zyvibe.com" target="_blank" rel="noopener">seo.zyvibe.com</a>
-          <a href="https://blog.zyvibe.com" target="_blank" rel="noopener">blog.zyvibe.com</a>
-          <a href="https://zyvibe.me">zyvibe.me</a>
-        </div>
-        <div class="foot-col">
-          <span class="mono">This hub</span>
-          <a href="#network">Network</a>
-          <a href="#blueprints">Blueprints</a>
-          <a href="#about">About</a>
-          <a href="#contact">Contact</a>
-        </div>
-        <div class="foot-col">
-          <span class="mono">Elsewhere</span>
-          <a href="https://github.com/Syedny2022" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://blog.zyvibe.com" target="_blank" rel="noopener">Newsletter</a>
-        </div>
-      </div>
-    </div>
-    <div class="foot-bottom">
-      <p>© <span id="yr">2026</span> Syed Moh · Zyvibe Network</p>
-      <p class="mono">Built solo · Edge-deployed</p>
-    </div>
-  </div>
+<footer class="zy-foot">
+<div><strong>Ecosystem</strong>
+<a href="https://zyvibe.com/use-cases">AI Workflows</a>
+<a href="https://seo.zyvibe.com/">SEO Tools</a>
+<a href="https://blog.zyvibe.com/">Guides</a>
+<a href="https://zyvibe.me/">Founder</a></div>
+<div><strong>Compare</strong>
+<a href="https://zyvibe.com/compare-harnesses">Agent costs</a>
+<a href="https://seo.zyvibe.com/compare-pricing/">Tool pricing</a>
+<a href="https://zyvibe.com/playbooks">Playbooks</a>
+<a href="https://zyvibe.com/goals">Goals</a>
+<a href="https://zyvibe.com/agents">Agents</a>
+<a href="https://zyvibe.com/harnesses">Harnesses</a></div>
+<div><strong>Participate</strong>
+<a href="https://zyvibe.com/submit">Submit a workflow</a>
+<a href="https://seo.zyvibe.com/submit/">Submit a tool</a>
+<a href="https://zyvibe.com/promote">Sponsor a workflow</a>
+<a href="https://seo.zyvibe.com/promote/">Feature a tool</a>
+<a href="https://zyvibe.com/showcase">Showcase</a>
+<a href="https://seo.zyvibe.com/featured/">Featured tools</a></div>
+<div><strong>Trust</strong>
+<a href="https://zyvibe.com/methodology">Methodology</a>
+<a href="https://zyvibe.com/about">About Zyvibe</a>
+<a href="https://seo.zyvibe.com/about/">About SEO Tools</a>
+<a href="https://zyvibe.com/disclosures">Disclosures</a>
+<a href="https://zyvibe.com/privacy">Privacy</a>
+<a href="https://zyvibe.com/terms">Terms</a>
+<a href="mailto:moh@zyvibe.com">Contact</a></div>
 </footer>
 
 <script>
@@ -462,7 +470,9 @@ footer.site{padding:52px 0 40px}
   document.querySelectorAll('.mobile-nav a').forEach(function(a){
     a.addEventListener('click', function(){ nav.classList.remove('open'); mb.setAttribute('aria-expanded','false'); });
   });
-  document.getElementById('yr').textContent = new Date().getFullYear();
+  document.addEventListener('keydown', function(e){
+    if(e.key==='Escape' && nav.classList.contains('open')){mb.click();mb.focus();}
+  });
 })();
 </script>
 </body>
