@@ -8,8 +8,9 @@
 <meta name="author" content="Syed Moh" />
 <link rel="canonical" href="https://zyvibe.me/" />
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
-<meta name="theme-color" content="#111214" media="(prefers-color-scheme: dark)" />
-<meta name="theme-color" content="#f4f3ee" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)" />
+<meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)" />
+<script>try{var t=localStorage.getItem('zyvibe:theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
 
 <!-- Open Graph -->
 <meta property="og:type" content="profile" />
@@ -83,7 +84,7 @@
   --bg:#111214; --surface:#18191c; --surface-2:#1f2024;
   --text:#f4f3ee; --text-dim:#9b9ca1; --text-mute:#6c6d72;
   --border:rgba(255,255,255,0.13); --border-strong:rgba(255,255,255,0.26);
-  --accent:#e05a47; --accent-ink:#ffffff;
+  --accent:#E11D48; --accent-ink:#ffffff;
   --maxw:1120px;
   --font-display:'Inter',system-ui,sans-serif;
   --font-body:'Inter',system-ui,sans-serif;
@@ -93,7 +94,7 @@ html[data-theme="light"]{
   --bg:#f4f3ee; --surface:#ffffff; --surface-2:#edece4;
   --text:#111214; --text-dim:#55565a; --text-mute:#8a8b90;
   --border:rgba(17,18,20,0.15); --border-strong:rgba(17,18,20,0.32);
-  --accent:#e05a47; --accent-ink:#ffffff;
+  --accent:#E11D48; --accent-ink:#ffffff;
 }
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font-body);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden;transition:background .25s ease,color .25s ease}
@@ -109,7 +110,7 @@ h1,h2,h3,h4{font-family:var(--font-display);font-weight:600;letter-spacing:-0.02
 header.site{position:sticky;top:0;z-index:100;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:20px}
 .nav-links{display:flex;align-items:center;gap:28px}
-.nav-links a{font-size:14px;color:var(--text-dim);transition:color .18s}
+.nav-links a{font-size:.83rem;font-weight:500;color:var(--text-dim);transition:color .18s}
 .nav-links a:hover{color:var(--text)}
 .nav-right{display:flex;align-items:center;gap:12px}
 .toggle{width:38px;height:38px;border:1px solid var(--border);background:transparent;border-radius:0;color:var(--text);cursor:pointer;display:grid;place-items:center;transition:border-color .18s,background .18s}
@@ -254,10 +255,16 @@ main h2[class],main h2,.zy-info h2{font-size:clamp(1.5rem,3vw,2.125rem)}
   <div class="wrap">
     <div class="nav" id="nav">
       <a href="/" aria-label="Zyvibe home">
-        <svg class="wm" viewBox="0 0 112 26" role="img" aria-label="Zyvibe">
-          <text x="0" y="20" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="-0.8" fill="currentColor">Zyvibe</text>
-          <circle cx="104" cy="18" r="3.2" fill="#e05a47"/>
-        </svg>
+        <svg class="wm" viewBox="122 65 476 133" role="img" aria-label="Zyvibe" style="height:22px;width:auto;display:block">
+<g fill="#E11D48">
+    <path d="M 124.0 66.0 L 198.5 66.0 L 198.5 81.5 L 146.0 160.0 L 201.0 160.0 L 201.0 176.0 L 122.0 176.0 L 122.0 161.0 L 174.5 82.0 L 124.0 82.0 Z" />
+    <path d="M 218.0 95.0 L 235.0 95.0 L 253.5 152.0 L 272.0 95.0 L 288.5 95.0 L 261.0 170.0 C 255.5 185.0 248.0 193.0 236.0 196.0 C 230.5 197.5 224.5 197.5 218.0 196.0 L 218.0 181.5 C 221.5 182.2 225.0 182.2 228.0 181.0 C 234.5 178.5 238.5 172.5 241.5 163.0 L 244.0 156.0 L 218.0 95.0 Z" />
+    <path d="M 302.0 95.0 L 319.5 95.0 L 339.0 157.0 L 358.5 95.0 L 376.0 95.0 L 347.5 176.0 L 330.5 176.0 Z" />
+    <path d="M 396.0 66.0 L 412.5 66.0 L 412.5 82.5 L 396.0 82.5 Z M 396.0 95.0 L 412.5 95.0 L 412.5 176.0 L 396.0 176.0 Z" />
+    <path d="M 432.0 66.0 L 448.5 66.0 L 448.5 106.0 C 454.0 98.5 463.0 93.5 475.0 93.5 C 496.0 93.5 508.5 109.5 508.5 135.5 C 508.5 161.5 496.0 177.5 475.0 177.5 C 463.0 177.5 454.0 172.5 448.5 165.0 L 448.5 176.0 L 432.0 176.0 Z M 448.5 135.5 C 448.5 152.0 457.0 163.0 470.0 163.0 C 483.0 163.0 491.5 152.0 491.5 135.5 C 491.5 119.0 483.0 108.0 470.0 108.0 C 457.0 108.0 448.5 119.0 448.5 135.5 Z" />
+    <path d="M 577.0 137.0 L 536.0 137.0 C 537.5 152.0 546.0 163.0 560.5 163.0 C 568.5 163.0 574.5 159.5 577.5 153.5 L 592.5 159.5 C 586.5 171.0 575.0 177.5 560.0 177.5 C 536.5 177.5 519.5 160.0 519.5 135.5 C 519.5 111.0 536.0 93.5 559.0 93.5 C 582.0 93.5 596.5 109.5 596.5 134.0 C 596.5 135.2 596.4 136.2 596.2 137.0 Z M 579.5 124.0 C 578.0 112.5 570.0 106.5 559.0 106.5 C 547.5 106.5 539.0 113.0 536.5 124.0 Z" />
+  </g>
+</svg>
       </a>
       <nav class="nav-links" aria-label="Primary"><a href="https://zyvibe.com/use-cases">AI Workflows</a>
 <a href="https://seo.zyvibe.com/">SEO Tools</a>
@@ -455,7 +462,7 @@ main h2[class],main h2,.zy-info h2{font-size:clamp(1.5rem,3vw,2.125rem)}
   }
   var stored;
   try { stored = localStorage.getItem(KEY); } catch(e){}
-  if(!stored){ stored = (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark'; }
+  if(!stored){ stored = 'dark'; }
   apply(stored);
   document.getElementById('themeBtn').addEventListener('click', function(){
     var next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
